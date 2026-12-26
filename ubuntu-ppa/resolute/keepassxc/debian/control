@@ -31,7 +31,7 @@ Vcs-Browser: https://github.com/keepassxreboot/keepassxc-packaging
 Package: keepassxc
 Architecture: any
 Depends: ${shlibs:Depends}, ${misc:Depends}, shared-mime-info
-Recommends: qt6-image-formats-plugins, qt6-wayland
+Recommends: qt6-image-formats-plugins, qt6-wayland, qt6-svg-plugin
 Replaces: keepassxc-beta
 Conflicts: keepassxc-beta
 Description: KeePass Cross-Platform Community Edition
